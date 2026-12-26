@@ -1,2 +1,26 @@
-# data_science_learning
-A collection of hands-on notebooks and practical exercises covering Python, data analysis, statistics, machine learning, and model evaluation.
+# Data Science Learning
+
+A collection of practical exercises and notebooks documenting my learning journey in Data Science and Machine Learning.
+
+## Topics
+
+- Python & Pandas
+- Exploratory Data Analysis
+- Statistics & Hypothesis Testing
+- Data Preprocessing & Feature Engineering
+- Regression
+- Classification
+- Model Evaluation & Optimization
+- Unsupervised Learning
+
+## Tools & Libraries
+
+- Google Colab
+- Python
+- NumPy & Pandas
+- Matplotlib & Seaborn
+- Scikit-learn
+
+## Author
+
+Tunahan Dikenova
